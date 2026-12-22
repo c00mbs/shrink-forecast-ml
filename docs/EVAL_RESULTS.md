@@ -1,5 +1,7 @@
 # Evaluation results — measured, deterministic
 
+> v0.1 synthetic evaluation, preserved as measured. Real-data v0.2 results: `docs/REAL_DATA_RESULTS.md`.
+
 Command: `python3 eval/run_eval.py` (Python 3.12, stdlib only). Run three
 times during development; output identical each time (all seeds fixed).
 Data: synthetic/fictional, n=1600, seed=42. See METHODOLOGY.md for protocol.
