@@ -14,4 +14,4 @@
   policies (`eval/run_real_eval.py`, `docs/REAL_DATA_RESULTS.md`).
   Headline is a negative result: neither model beats the train median
   under temporal validation.
-- 8 new tests (22 total); CI runs the real-data eval.
+- 8 new tests (22 total).
